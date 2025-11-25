@@ -30,10 +30,12 @@ npm run dev
 
 ## Скриншоты
 
-Добавьте сюда реальные изображения из папки `screenshots/`:
+1. `screen/image1.png` — светлая тема со списком заметок.
+2. `screen/image5.png` — тёмная тема, поиск и удаление.
+3. `screen/image2.png` — создание заметки.
+4. `screen/image3.png` — созданные заметки.
+5. `screen/image4.png` — поиск заметок.
 
-1. `screenshots/light-theme.png` — светлая тема со списком заметок.
-2. `screenshots/dark-theme.png` — тёмная тема, поиск и удаление.
 
 ## Выводы
 
@@ -46,7 +48,7 @@ npm run dev
 
 ## Репозиторий
 
-Ссылка на GitHub с исходным кодом и этим README: `<укажите ссылку на репозиторий>` (замените на реальную перед сдачей).
+Ссылка на GitHub с исходным кодом и этим README: `https://github.com/ProstoRoma02/TIP_notes`.
 
 
 
